@@ -1,0 +1,35 @@
+CANTEEN QUEUE SYSTEM - DATA SUMMARY
+====================================
+
+Dataset: canteen_queue_data.csv
+Total Records: 1653
+Period: 2025-10-27 to 2025-10-31 (5 weekdays)
+
+KEY STATISTICS:
+--------------
+Average Waiting Time: 12.30 minutes
+Average Service Time: 4.04 minutes
+Average Queue Length: 13.2 students
+
+Peak Hour Statistics (12:30-13:30):
+- Average Wait: 15.07 min
+- Max Wait: 20.00 min
+- Avg Queue: 16.5 students
+
+Off-Peak Statistics:
+- Average Wait: 5.02 min
+- Max Wait: 7.95 min
+- Avg Queue: 4.6 students
+
+IDENTIFIED ISSUES:
+-----------------
+1. Peak hour waiting times exceed 15 minutes
+2. Queue lengths reach 20+ students during lunch rush
+3. Uneven counter utilization
+4. Service bottleneck during 12:30-13:30
+
+PROPOSED ANALYSIS:
+-----------------
+- Queuing theory (M/M/c model)
+- SimPy simulation for scenario testing
+- Optimization: counter allocation, service process improvement
